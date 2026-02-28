@@ -1,0 +1,16 @@
+skill: keychain
+version: 1.0.0
+description: "macOS Keychain integration for encrypted secret storage"
+core_version: 0.1.0
+adds:
+  - src/keychain.ts
+modifies:
+  - src/env.ts
+  - setup/environment.ts
+  - setup/verify.ts
+structured:
+  npm_dependencies: {}
+  env_additions: []
+conflicts: []
+depends: []
+test: "npm run build"
