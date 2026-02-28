@@ -1,0 +1,13 @@
+skill: fix-schedule-timezone
+version: 1.0.0
+description: "Fix double timezone offset on 'once' scheduled tasks"
+core_version: 0.1.0
+adds: []
+modifies:
+  - src/ipc.ts
+structured:
+  npm_dependencies: {}
+  env_additions: []
+conflicts: []
+depends: []
+test: "npm run build"
