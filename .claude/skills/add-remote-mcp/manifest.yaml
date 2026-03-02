@@ -1,0 +1,15 @@
+skill: add-remote-mcp
+version: 1.0.0
+description: "Connect container agents to remote MCP servers over HTTP via config"
+core_version: 0.1.0
+adds:
+  - mcp-servers.json
+modifies:
+  - src/container-runner.ts
+  - container/agent-runner/src/index.ts
+structured:
+  npm_dependencies: {}
+  env_additions: []
+conflicts: []
+depends: []
+test: "npm run build"
